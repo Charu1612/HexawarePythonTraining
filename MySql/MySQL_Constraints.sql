@@ -1,4 +1,4 @@
-/*SELECT VERSION() AS mysql_version;
+SELECT VERSION() AS mysql_version;
 
 SELECT @@SESSION.sql_mode AS sql_mode;
 
@@ -12,7 +12,7 @@ SELECT DATABASE() AS active_database;
 
 SHOW TABLES;
 
-/*CREATE TABLE TrialLab (
+CREATE TABLE TrialLab (
     id INT PRIMARY KEY,
     name VARCHAR(100) NOT NULL
 ) ENGINE=InnoDB;
@@ -47,52 +47,52 @@ VALUES
 (6, 'Meera', 'Designer', 50000);*/
 
 
-/*SELECT * FROM Employee;*/
+SELECT * FROM Employee;
 
-/*CREATE TABLE PrimaryKeyLab (
+CREATE TABLE PrimaryKeyLab (
  eid INT PRIMARY KEY,
  name VARCHAR(100)
-) ENGINE=InnoDB;*/
+) ENGINE=InnoDB;
 
-/*INSERT INTO PrimaryKeyLab VALUES (1,'Rahul'),(2,'Priya');*/
+INSERT INTO PrimaryKeyLab VALUES (1,'Rahul'),(2,'Priya');
 
-/*SELECT * FROM PrimaryKeyLab ORDER BY eid;*/
+SELECT * FROM PrimaryKeyLab ORDER BY eid;
 
 
-/*INSERT INTO PrimaryKeyLab VALUES (7,'Arjun');
+INSERT INTO PrimaryKeyLab VALUES (7,'Arjun');
 
-INSERT INTO PrimaryKeyLab VALUES (NULL,'Sneha');*/
+INSERT INTO PrimaryKeyLab VALUES (NULL,'Sneha');
 
-/*SELECT * FROM PrimaryKeyLab WHERE eid=1;
+SELECT * FROM PrimaryKeyLab WHERE eid=1;
 UPDATE PrimaryKeyLab SET name='Rahul Kumar' WHERE eid=1;
-SELECT * FROM PrimaryKeyLab WHERE eid=1;*/
+SELECT * FROM PrimaryKeyLab WHERE eid=1;
 
-/*CREATE TABLE UniqueLab (
+CREATE TABLE UniqueLab (
  eid INT PRIMARY KEY,
  employee_code VARCHAR(10) NOT NULL,
  email VARCHAR(100),
  UNIQUE KEY uq_ul_code (employee_code),
  UNIQUE KEY uq_ul_email (email)
-) ENGINE=InnoDB;*/
+) ENGINE=InnoDB;
 
-/*INSERT INTO UniqueLab VALUES
+INSERT INTO UniqueLab VALUES
 (1,'E001','rahul@lab.test'),(2,'E002','priya@lab.test');
 
-INSERT INTO UniqueLab VALUES (3,'E003','rahul@lab.test');*/
+INSERT INTO UniqueLab VALUES (3,'E003','rahul@lab.test');
 
-/*SELECT * FROM UniqueLab;
+SELECT * FROM UniqueLab;
 
 INSERT INTO UniqueLab VALUES
 (3,'E003','rahul3@lab.test'),
 (4,'E004','priya4@lab.test');
 
-SELECT * FROM UniqueLab;*/
+SELECT * FROM UniqueLab;
 
-/*INSERT INTO UniqueLab VALUES
-(5,'E005','rahul@lab.test');*/
+INSERT INTO UniqueLab VALUES
+(5,'E005','rahul@lab.test');
 
 
-/*INSERT INTO UniqueLab VALUES
+INSERT INTO UniqueLab VALUES
 (5,'E005',NULL),(6,'E006',NULL);
 
 SELECT eid,employee_code,email FROM UniqueLab ORDER BY eid;
@@ -355,6 +355,8 @@ CREATE TABLE AlterLab (
  age INT,
  salary DECIMAL(10,2)
 ) ENGINE=InnoDB;
-*/
+
 INSERT INTO AlterLab VALUES(1,'Rahul','r@lab.test',25,35000);
+
+
 
